@@ -1,0 +1,13 @@
+{
+  "title": "Dell G3",
+  "profile": "Modo de energía",
+  "balanced": "Equilibrado",
+  "performance": "Rendimiento",
+  "fans": "Ventiladores",
+  "auto": "Automático",
+  "rpm": "%1 RPM",
+  "noPermission": "Falta la regla de los ventiladores",
+  "cpu": "CPU",
+  "gpu": "GPU",
+  "firmwareMax": "En rendimiento van al máximo"
+}

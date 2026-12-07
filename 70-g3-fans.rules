@@ -1,0 +1,3 @@
+# rinku.g3-power: let the wheel group set the Dell G3 fan boost without sudo.
+# fan1_boost/fan2_boost: 0 = automatic, 1-100 = % of max RPM. Resets at boot.
+ACTION=="add", SUBSYSTEM=="hwmon", ATTR{name}=="alienware_wmi", RUN+="/usr/bin/chgrp wheel /sys%p/fan1_boost /sys%p/fan2_boost", RUN+="/usr/bin/chmod 0664 /sys%p/fan1_boost /sys%p/fan2_boost"

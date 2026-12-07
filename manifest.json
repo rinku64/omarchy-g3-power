@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "rinku.g3-power",
+  "name": "G3 Power",
+  "version": "1.0.0",
+  "author": "rinku",
+  "license": "MIT",
+  "description": "Dell G3 3500: switch Balanced/Performance, set the fan boost and see CPU/GPU temperature.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "G3 Power",
+    "description": "Power profile icon; click opens a panel with temperatures, profile and fan speed.",
+    "category": "System",
+    "aliases": [
+      "g3",
+      "fans"
+    ],
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Dell G3",
+  "profile": "Power profile",
+  "balanced": "Balanced",
+  "performance": "Performance",
+  "fans": "Fans",
+  "auto": "Auto",
+  "rpm": "%1 RPM",
+  "noPermission": "Fan rule not installed",
+  "cpu": "CPU",
+  "gpu": "GPU",
+  "firmwareMax": "Performance keeps them at max"
+}
